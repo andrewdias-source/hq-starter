@@ -1,0 +1,14 @@
+{
+  "_about": "Visual styles (looks) you copy from the swipe file, each with the template the next piece starts from and the clients it's approved for. HQ → Swipe file → Looks shows them. `refs` = swipe-file post shortcodes, `examples` = HQ card ids, `clients[].until` = the client moved on from it. Copy `_example` into `looks` to start. Ships empty.",
+  "_example": {
+    "id": "text-box-on-photo",
+    "name": "Text box on a photo",
+    "kind": "carousel",
+    "line": "A white box with black type over a real photo, one line per slide. Good for list formats.",
+    "refs": [],
+    "examples": [],
+    "template": { "type": "script", "path": "scripts/carousels/text-box.py", "note": "Where the template lives" },
+    "clients": [{ "slug": "client-slug", "since": "2026-01-01", "note": "Why it was approved" }]
+  },
+  "looks": []
+}

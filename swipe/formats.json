@@ -1,0 +1,13 @@
+{
+  "_about": "Repeatable content ideas (formats). HQ → Swipe file → Formats tags every swipe-file post whose caption matches a format's `match` (a case-insensitive regular expression), shows which formats are rising, and makes idea cards from one. `codes` = post shortcodes that always belong to it, `not` = shortcodes that never do. Copy `_example` into `formats` to start. Ships empty.",
+  "_example": {
+    "id": "mistakes",
+    "name": "The mistakes people make with [topic]",
+    "pattern": "One common mistake per slide or beat, each with the fix. Ends by asking what they'd add.",
+    "how": "Collect real mistakes from your own work and public comment threads (never invented ones). 5 mistakes, each with a fix you can back up. Then pick a look, then use the client's own photos or footage.",
+    "match": "mistakes? (people|everyone|most people) make|biggest mistake|stop doing|wrong about|\\bmyths?\\b",
+    "codes": [],
+    "not": []
+  },
+  "formats": []
+}

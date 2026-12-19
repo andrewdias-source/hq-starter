@@ -1,0 +1,22 @@
+# Yours only: settings, secrets, the database and your media. Never commit.
+hq.config.json
+.env
+app/hq/.env
+app/hq/data/
+app/hq/dist/
+app/hq/node_modules/
+setup/answers.md
+.DS_Store
+
+# Each person's own swipe data (made nightly by scripts/swipe/daily.sh)
+swipe/accounts.md
+swipe/outliers.md
+swipe/library.csv
+swipe/saves.md
+swipe/references.md
+swipe/lessons.md
+swipe/daily/
+setup/progress.md
+
+# Drawn on each Mac at build time
+app/hq/public/icon-*.png

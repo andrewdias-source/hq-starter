@@ -1,0 +1,23 @@
+{
+  "name": "hq-starter",
+  "private": true,
+  "version": "0.1.0",
+  "description": "HQ: a content command center (Instagram publishing, inbox, insights, pipeline).",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "node --watch server/index.js & vite",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "app": "bash macos/build-app.sh"
+  },
+  "dependencies": {
+    "lucide-react": "^0.460.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.0"
+  }
+}

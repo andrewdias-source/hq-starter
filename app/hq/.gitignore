@@ -1,0 +1,5 @@
+# Local state: database, thumbnails, prepared uploads, media host project. Never commit.
+data/
+dist/
+node_modules/
+.env
